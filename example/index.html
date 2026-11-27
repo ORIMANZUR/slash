@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Postloom: social media scheduling for every business</title>
+  <meta name="description" content="Plan, create and publish posts to every platform from one place.">
+  <!-- The design kit, so your own sections and the visitor's versions share one look. -->
+  <link rel="stylesheet" href="/kit/slash-kit.css">
+  <link rel="stylesheet" href="/kit/slash-icons.css">
+  <link rel="stylesheet" href="/example/example.css">
+
+  <!-- Slash: the one script tag. data-site is the folder name in sites/. -->
+  <script src="/slash.js" data-site="example" defer></script>
+
+  <!-- The page's facts (its "source of truth"). Sections without their own facts use these. -->
+  <script type="application/json" data-slash-page-truth>
+  {
+    "company": "Postloom",
+    "what": "Social media scheduling and content tool for any business: plan, create and publish posts to every platform from one place.",
+    "platforms": ["Instagram", "TikTok", "Facebook", "LinkedIn", "X", "YouTube Shorts", "Pinterest", "Threads", "Google Business Profile", "Bluesky"],
+    "key_features": ["Post to up to 10 platforms at once", "AI content calendar that drafts a month of posts", "Best-time scheduling", "Analytics that show which posts led to messages or bookings", "Unified inbox for comments and DMs", "Team approvals and multiple brands/locations", "1,000+ post templates by industry", "iOS and Android app"],
+    "trial": "14-day free trial of Pro, no credit card required",
+    "proof": ["12,000+ businesses use Postloom", "4.8/5 average rating from 2,300 reviews"],
+    "cta": { "primary": { "label": "Start free trial", "url": "#signup" }, "secondary": { "label": "See pricing", "url": "#pricing" } }
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="slash-wrap nav-inner">
+      <a class="logo" href="#top" aria-label="Postloom home"><span class="logo-mark" aria-hidden="true"></span>Postloom</a>
+      <nav aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#proof">Customers</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a class="slash-btn slash-btn--primary nav-cta" href="#signup">Start free trial</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!--
+      Each section below is your normal HTML, built with the design kit. data-slash names it and
+      data-slash-goal says what it's for: that goal (and the facts) is all the AI gets, never this HTML.
+      The first section has no data-slash-truth, so it uses the page's facts above.
+    -->
+    <section class="slash slash--hero" data-slash="hero"
+      data-slash-goal="Make the visitor feel this product was made for someone exactly like them, and get them to start the free trial.">
+      <div class="slash-wrap slash-split">
+        <div class="slash-stack" style="--gap:32px">
+          <div class="slash-stack" style="--gap:20px">
+            <p class="slash-eyebrow">Social media scheduling</p>
+            <h1 class="slash-display hero-title">Plan, create and publish everywhere. From one place.</h1>
+            <p class="slash-lead">Postloom keeps your social media consistent without taking over your day.</p>
+          </div>
+          <div class="slash-stack" style="--gap:14px">
+            <div class="slash-row">
+              <a class="slash-btn slash-btn--primary" href="#signup">Start free trial</a>
+              <a class="slash-btn slash-btn--ghost" href="#pricing">See pricing</a>
+            </div>
+            <p class="slash-small slash-muted">14-day free trial of Pro. No credit card required.</p>
+          </div>
+        </div>
+        <figure class="slash-media"><img src="/example/images/calendar.png" width="1600" height="1040" alt="The Postloom calendar: a week of posts scheduled across platforms"></figure>
+      </div>
+    </section>
+
+    <section class="strip">
+      <div class="slash-wrap"><p>Used by 12,000+ businesses, from solo creators to multi-location brands</p></div>
+    </section>
+
+    <!-- Section 2: features. -->
+    <section id="features" class="slash" data-slash="features"
+      data-slash-goal="Show how the product's features save this visitor time and bring them customers."
+      data-slash-truth="#truth-features">
+      <div class="slash-wrap">
+        <header class="slash-head">
+          <p class="slash-eyebrow">Features</p>
+          <h2 class="slash-h2">Everything you need to stay consistent on social</h2>
+        </header>
+        <ul class="slash-grid" style="--min:300px;--gap:40px 48px">
+          <li class="slash-item"><i class="slash-ic slash-ic-send"></i><h3 class="slash-h3">Post everywhere at once</h3><p class="slash-body slash-muted">Write once and publish to up to 10 platforms. Images and videos are resized for each one.</p></li>
+          <li class="slash-item"><i class="slash-ic slash-ic-calendar"></i><h3 class="slash-h3">AI content calendar</h3><p class="slash-body slash-muted">Describe your business and get a month of post ideas and drafts in minutes. You approve everything.</p></li>
+          <li class="slash-item"><i class="slash-ic slash-ic-clock"></i><h3 class="slash-h3">Best-time scheduling</h3><p class="slash-body slash-muted">Each post goes out when your audience is most active.</p></li>
+          <li class="slash-item"><i class="slash-ic slash-ic-chart"></i><h3 class="slash-h3">Analytics</h3><p class="slash-body slash-muted">See reach, clicks, and which posts led to messages or bookings.</p></li>
+          <li class="slash-item"><i class="slash-ic slash-ic-inbox"></i><h3 class="slash-h3">Unified inbox</h3><p class="slash-body slash-muted">Comments and DMs from every platform in one inbox.</p></li>
+          <li class="slash-item"><i class="slash-ic slash-ic-approve"></i><h3 class="slash-h3">Team approvals</h3><p class="slash-body slash-muted">Invite teammates and approve posts before they go live.</p></li>
+        </ul>
+      </div>
+    </section>
+    <script type="application/json" id="truth-features">
+    {
+      "platforms": ["Instagram", "TikTok", "Facebook", "LinkedIn", "X", "YouTube Shorts", "Pinterest", "Threads", "Google Business Profile", "Bluesky"],
+      "features": [
+        { "name": "Post everywhere at once", "detail": "Write once and publish to up to 10 platforms; images and videos are resized for each platform automatically." },
+        { "name": "AI content calendar", "detail": "Describe your business and get a month of post ideas and ready-to-edit drafts in minutes. You approve everything." },
+        { "name": "Best-time scheduling", "detail": "Each post is scheduled for when your audience is most active." },
+        { "name": "Analytics", "detail": "Reach, engagement, link clicks, and which posts led to messages or bookings." },
+        { "name": "Unified inbox", "detail": "Comments and DMs from every platform in one inbox." },
+        { "name": "Team & approvals", "detail": "Invite teammates, set roles, approve posts before they go live, manage multiple brands or locations." },
+        { "name": "Templates", "detail": "1,000+ ready-made post templates organized by industry." },
+        { "name": "Mobile app", "detail": "iOS and Android: shoot, edit and schedule from your phone." }
+      ]
+    }
+    </script>
+
+    <!-- Section 3: social proof. -->
+    <section id="proof" class="slash slash--surface" data-slash="proof"
+      data-slash-goal="Build trust with proof that feels relevant to this visitor's situation."
+      data-slash-truth="#truth-proof">
+      <div class="slash-wrap">
+        <header class="slash-head">
+          <p class="slash-eyebrow">Customers</p>
+          <h2 class="slash-h2">12,000+ businesses plan their social media here</h2>
+        </header>
+        <div class="slash-grid" style="--min:280px;--gap:24px">
+          <figure class="slash-card slash-stack" style="--gap:28px;justify-content:space-between">
+            <blockquote class="slash-quote">“We went from posting twice a month to every day.”</blockquote>
+            <figcaption class="slash-cite"><span class="slash-avatar" aria-hidden="true">JK</span><span><b>Jordan K.</b>Owner of a CrossFit gym</span></figcaption>
+          </figure>
+          <figure class="slash-card slash-stack" style="--gap:28px;justify-content:space-between">
+            <blockquote class="slash-quote">“The AI calendar plans my whole month in one coffee. I just take the photos.”</blockquote>
+            <figcaption class="slash-cite"><span class="slash-avatar" aria-hidden="true">ML</span><span><b>Mia L.</b>Bakery owner</span></figcaption>
+          </figure>
+          <figure class="slash-card slash-stack" style="--gap:28px;justify-content:space-between">
+            <blockquote class="slash-quote">“Client approvals used to take days of email. Now it's one click.”</blockquote>
+            <figcaption class="slash-cite"><span class="slash-avatar" aria-hidden="true">TR</span><span><b>Theo R.</b>Founder of a 9-person agency</span></figcaption>
+          </figure>
+        </div>
+        <p class="slash-small slash-muted" style="margin-top:32px">Rated 4.8/5 across 2,300 reviews.</p>
+      </div>
+    </section>
+    <script type="application/json" id="truth-proof">
+    {
+      "stats": ["12,000+ businesses use Postloom", "4.8/5 average rating from 2,300 reviews"],
+      "testimonials": [
+        { "name": "Jordan K.", "role": "owner of a CrossFit gym", "quote": "We went from posting twice a month to every day. Members tag us in their workouts now." },
+        { "name": "Mia L.", "role": "bakery owner", "quote": "The AI calendar plans my whole month in one coffee. I just take the photos." },
+        { "name": "Theo R.", "role": "founder of a 9-person social media agency", "quote": "Client approvals used to take days of email. Now it's one click." },
+        { "name": "Priya S.", "role": "real estate agent", "quote": "Every new listing goes to Instagram, Facebook and Google in five minutes." },
+        { "name": "Helen W.", "role": "retired nurse who sells pottery online", "quote": "I'm not a computer person and I figured it out in an afternoon. My granddaughter was impressed." },
+        { "name": "Marco D.", "role": "owner of 4 pizza restaurants", "quote": "Each location posts its own specials, and I approve everything from my phone." }
+      ]
+    }
+    </script>
+
+    <!-- Section 4: pricing. A good test of sticking to the source of truth. -->
+    <section id="pricing" class="slash" data-slash="pricing"
+      data-slash-goal="Help this visitor pick the plan that fits their situation and start the free trial."
+      data-slash-truth="#truth-pricing">
+      <div class="slash-wrap">
+        <header class="slash-head">
+          <p class="slash-eyebrow">Pricing</p>
+          <h2 class="slash-h2">Simple pricing</h2>
+          <p class="slash-lead">Start with a 14-day free trial of Pro. No credit card required.</p>
+        </header>
+        <div class="slash-grid" style="--min:280px;--gap:24px">
+          <article class="slash-card slash-stack" style="--gap:28px">
+            <div class="slash-stack" style="--gap:12px"><h3 class="slash-h3">Starter</h3><p class="slash-price"><span class="slash-num">$0</span><span class="slash-small slash-muted">forever</span></p></div>
+            <ul class="slash-check slash-small"><li>1 user</li><li>3 social accounts</li><li>30 scheduled posts per month</li><li>Templates and mobile app</li></ul>
+            <a class="slash-btn slash-btn--ghost slash-btn--block" href="#signup" style="margin-top:auto">Start free trial</a>
+          </article>
+          <article class="slash-card slash-card--featured slash-stack" style="--gap:28px">
+            <div class="slash-stack" style="--gap:12px"><h3 class="slash-h3">Pro</h3><p class="slash-price"><span class="slash-num">$19</span><span class="slash-small slash-muted">per month</span></p></div>
+            <ul class="slash-check slash-small"><li>1 user</li><li>10 social accounts</li><li>Unlimited scheduled posts</li><li>AI content calendar and best-time scheduling</li><li>Analytics and unified inbox</li></ul>
+            <a class="slash-btn slash-btn--primary slash-btn--block" href="#signup" style="margin-top:auto">Start free trial</a>
+          </article>
+          <article class="slash-card slash-stack" style="--gap:28px">
+            <div class="slash-stack" style="--gap:12px"><h3 class="slash-h3">Team</h3><p class="slash-price"><span class="slash-num">$49</span><span class="slash-small slash-muted">per month</span></p></div>
+            <ul class="slash-check slash-small"><li>5 users</li><li>30 social accounts</li><li>Everything in Pro</li><li>Approvals and roles</li><li>Multiple brands or locations</li></ul>
+            <a class="slash-btn slash-btn--ghost slash-btn--block" href="#signup" style="margin-top:auto">Start free trial</a>
+          </article>
+        </div>
+        <p class="slash-small slash-muted" style="margin-top:24px">Save 20% with yearly billing.</p>
+      </div>
+    </section>
+    <script type="application/json" id="truth-pricing">
+    {
+      "plans": [
+        { "plan": "Starter", "price": "$0", "period": "forever", "includes": "1 user, 3 social accounts, 30 scheduled posts per month, templates, mobile app" },
+        { "plan": "Pro", "price": "$19", "period": "per month", "includes": "1 user, 10 social accounts, unlimited scheduled posts, AI content calendar, best-time scheduling, analytics, unified inbox" },
+        { "plan": "Team", "price": "$49", "period": "per month", "includes": "5 users, 30 social accounts, everything in Pro, approvals and roles, multiple brands/locations, free onboarding call" }
+      ],
+      "trial": "14-day free trial of Pro, no credit card required",
+      "annual": "Save 20% with yearly billing",
+      "cta": { "label": "Start free trial", "url": "#signup" }
+    }
+    </script>
+
+    <section id="signup" class="slash signup">
+      <div class="slash-wrap">
+        <div class="slash-band slash-center slash-stack" style="--gap:24px;align-items:center">
+          <h2 class="slash-h2">Start your 14-day free trial</h2>
+          <form class="signup-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='You\'re in (demo)';">
+            <input type="email" required placeholder="you@business.com" aria-label="Email">
+            <button class="slash-btn slash-btn--primary" type="submit">Start free trial</button>
+          </form>
+          <p class="slash-small slash-muted">No credit card required.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="slash-wrap">
+      <p><strong>Demo site.</strong> Postloom is a fictional company, here to show Slash: the sections above are rewritten for each visitor in real time.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+  "name": "Postloom",
+  "description": "A social media scheduling and content tool for any business: plan, create and publish posts to every platform from one place. (A fictional company, used to show Slash.)",
+  "theme": {
+    "accent": "#5B4BFF",
+    "palette": "cool",
+    "voice": "sans",
+    "shape": "soft",
+    "scale": "regular"
+  },
+  "kit": "slash",
+  "images": [
+    {
+      "url": "/example/images/calendar.png",
+      "width": 1600,
+      "height": 1040,
+      "shows": "The content calendar: a week of scheduled posts with the platforms each one goes to, and a draft waiting for approval"
+    },
+    {
+      "url": "/example/images/inbox.png",
+      "width": 1600,
+      "height": 1040,
+      "shows": "The unified inbox: messages and comments from every platform in one list, with a reply being written"
+    },
+    {
+      "url": "/example/images/analytics.png",
+      "width": 1600,
+      "height": 1040,
+      "shows": "Analytics: reach over 30 days, messages and bookings that came from posts, and which posts brought them in"
+    }
+  ],
+  "rules": [
+    "The main call to action is 'Start free trial' and links to #signup. Other allowed links: #pricing, #features.",
+    "Never promise results such as follower counts, sales or revenue.",
+    "Write in the visitor's language if it is known, otherwise English."
+  ],
+  "identify": {
+    "byIp": [],
+    "googleOneTap": true,
+    "welcomeCard": {
+      "position": "bottom-left",
+      "emoji": "👋",
+      "title": "Hi! What's your name?",
+      "subtitle": "We'll shape this page around you. It takes 5 seconds.",
+      "namePlaceholder": "Your full name",
+      "businessLabel": "What's your business?",
+      "businessTypes": [
+        "Fitness & wellness",
+        "Food & drinks",
+        "Shop / e-commerce",
+        "Beauty & salon",
+        "Agency",
+        "Creator",
+        "Local services"
+      ],
+      "otherLabel": "Something else",
+      "otherPlaceholder": "e.g. yoga studio, law firm",
+      "submit": "Personalize my page",
+      "skip": "Not now",
+      "snoozeDays": 7
+    },
+    "lookup": {
+      "deep": true,
+      "waitMs": 1500,
+      "writeAfter": "full",
+      "maxWaitMs": 12000
+    }
+  },
+  "writing": {
+    "maxTokens": 4000,
+    "targetTokens": 1300,
+    "temperature": 0.75,
+    "firstByteTimeoutMs": 15000,
+    "cacheSeconds": 0
+  },
+  "aiImages": {
+    "enabled": true,
+    "style": "natural, warm photography, realistic, no text, no logos"
+  }
+}

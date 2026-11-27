@@ -1,0 +1,39 @@
+/* The example page's own chrome (nav, strip, signup form, footer). Everything else comes from the kit. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--slash-font); color: var(--slash-ink); background: var(--slash-bg); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+
+.nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .82); backdrop-filter: saturate(180%) blur(14px); border-bottom: 1px solid var(--slash-line); }
+.nav-inner { display: flex; align-items: center; gap: 28px; height: 64px; }
+.nav-inner > * { animation: none; } /* the header is page chrome: it doesn't take the kit's entrance animation */
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 18px; letter-spacing: -.03em; text-decoration: none; }
+.logo-mark { position: relative; width: 24px; height: 24px; border-radius: 7px; background: var(--slash-primary); }
+.logo-mark::after { content: ''; position: absolute; inset: 6px; border-radius: 50%; border: 2.5px solid #fff; border-right-color: transparent; }
+.nav nav { display: flex; gap: 28px; margin-left: auto; }
+.nav nav a { text-decoration: none; color: var(--slash-muted); font-weight: 500; font-size: 15px; transition: color .15s ease; }
+.nav nav a:hover { color: var(--slash-ink); }
+.nav-cta { height: 38px; padding: 0 16px; font-size: 14px; align-self: center; }
+@media (max-width: 680px) { .nav nav { display: none; } .nav-cta { margin-left: auto; } }
+
+.strip { border-block: 1px solid var(--slash-line); }
+.strip p { margin: 0; padding: 20px 0; text-align: center; color: var(--slash-muted); font-size: 14px; font-weight: 500; letter-spacing: -.005em; }
+
+.signup { padding-block: 0 clamp(72px, 9vw, 128px); }
+.signup-form { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: 100%; }
+.signup-form input { height: 46px; min-width: min(320px, 100%); padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .22); background: rgba(255, 255, 255, .08); color: #fff; font: inherit; font-size: 15px; outline: none; }
+.signup-form input::placeholder { color: rgba(255, 255, 255, .5); }
+.signup-form input:focus { border-color: rgba(255, 255, 255, .6); }
+
+.footer { padding: 28px 0 120px; color: var(--slash-muted); font-size: 14px; border-top: 1px solid var(--slash-line); }
+.footer p { margin: 0; }
+
+/* While a section waits for the visitor's version, your original shows a quiet "working" line. */
+[data-slash][data-slash-state="waiting"], [data-slash][data-slash-state="writing"], [data-slash][data-slash-state="streaming"] { position: relative; }
+[data-slash][data-slash-state="waiting"]::after, [data-slash][data-slash-state="writing"]::after, [data-slash][data-slash-state="streaming"]::after {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--slash-primary) 50%, transparent 100%);
+  background-size: 50% 100%; background-repeat: no-repeat; animation: slash-working 1.4s ease-in-out infinite;
+}
+@keyframes slash-working { from { background-position: -50% 0; } to { background-position: 150% 0; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } [data-slash]::after { animation: none !important; } }
