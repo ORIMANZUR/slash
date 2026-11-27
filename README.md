@@ -40,7 +40,7 @@ MIT licensed. No accounts and no dashboard: one small Node server and one script
 You need Node 20.12 or later.
 
 ```bash
-git clone https://github.com/orimanzur12/slash.git
+git clone https://github.com/ORIMANZUR/slash.git
 ```
 
 ```bash

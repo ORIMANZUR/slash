@@ -1,6 +1,6 @@
 /*!
  * slash.js: websites that rewrite themselves for every visitor.
- * https://github.com/orimanzur12/slash · MIT license
+ * https://github.com/ORIMANZUR/slash · MIT license
  *
  * Add one script tag:
  *
