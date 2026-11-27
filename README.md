@@ -284,7 +284,7 @@ Only `name` is needed. Everything else has a default. The file is read on every 
     "byIp": [],              // [] (default, off) or ["rb2b", "1lookup"]
     "byIpBudgetMs": 2500,
     "googleOneTap": true,    // needs GOOGLE_CLIENT_ID
-    "oneTapWaitMs": 0,
+    "oneTapWaitMs": 8000,    // then the welcome card shows too (Google can still answer). 0: wait for Google
     "welcomeCard": {         // false: no card. Every text below can be changed.
       "position": "bottom-left",
       "title": "Hi! What's your name?",

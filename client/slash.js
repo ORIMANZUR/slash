@@ -179,7 +179,7 @@
     // Load Google's script now, so One Tap can appear the moment the server has answered.
     if (state.config.googleClientId) setUpGoogle(request).catch(() => {});
 
-    const trace = [];
+    const trace = (state.trace = []); // filled in step by step, so Slash.state.trace shows the progress
     try {
       const answer = await postToServer('/identify', request);
       trace.push(...(answer.trace || []));
@@ -264,7 +264,10 @@
   /** Show Google's prompt. Resolves with the server's answer, or null if it couldn't show or was closed. */
   function askGoogle(request, trace) {
     const startedAt = performance.now();
-    const giveUpAfter = state.config.identify.oneTapWaitMs || 0; // 0: leave the prompt up until the visitor answers
+    // Google sometimes never answers (a blocked script, a browser that keeps its prompt pending).
+    // After this long the welcome card shows too, so nobody is left waiting. Google's prompt stays
+    // up, and a sign-in that comes later still counts (see signedInLater). 0: wait however long it takes.
+    const giveUpAfter = state.config.identify.oneTapWaitMs ?? 8000;
     const browserHandlesIt = 'IdentityCredential' in window; // Chrome and Edge show it themselves (FedCM)
 
     return new Promise((resolve) => {
@@ -279,10 +282,7 @@
         resolve(answer || null);
       };
       whenGoogleAnswers = (answer) => (answer.profile ? finish('matched', answer, answer.how) : finish('error', null, answer.error));
-      const timer = giveUpAfter > 0 && setTimeout(() => {
-        quietly(() => google.accounts.id.cancel());
-        finish('timeout', null, `no answer in ${giveUpAfter / 1000}s`);
-      }, giveUpAfter);
+      const timer = giveUpAfter > 0 && setTimeout(() => finish('timeout', null, `no answer in ${giveUpAfter / 1000}s, so the welcome card shows too`), giveUpAfter);
 
       setUpGoogle(request)
         .then(() =>
@@ -297,7 +297,7 @@
     });
   }
 
-  /** They signed in with Google after we stopped waiting (the welcome card was up, or nothing was): use it now. */
+  /** They signed in with Google after we stopped waiting (the welcome card is up, or was skipped): use it now. */
   function signedInLater(answer) {
     if (state.visitor || !answer || !answer.profile) return;
     if (state.welcomeCard) state.welcomeCard.close();

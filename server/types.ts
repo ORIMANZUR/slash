@@ -168,7 +168,10 @@ export interface IdentifySettings {
   /** The longest the IP lookup may take, all providers together. */
   byIpBudgetMs: number;
   googleOneTap: boolean;
-  /** 0: Google's prompt stays until the visitor answers. More: after this long, the welcome card shows instead. */
+  /**
+   * How long to wait for Google before the welcome card shows too (8000 by default). Google's prompt
+   * stays up, and signing in with it later still counts. 0: wait for Google however long it takes.
+   */
   oneTapWaitMs: number;
   /** The card that asks for a name when nothing else worked, or false to never ask. */
   welcomeCard: WelcomeCardSettings | false;

@@ -69,7 +69,7 @@ function identifyFrom(raw: any): IdentifySettings {
     byIp: Array.isArray(raw.byIp) ? raw.byIp.filter((p: string) => p === 'rb2b' || p === '1lookup') : [],
     byIpBudgetMs: raw.byIpBudgetMs ?? 2500,
     googleOneTap: raw.googleOneTap !== false,
-    oneTapWaitMs: raw.oneTapWaitMs ?? 0,
+    oneTapWaitMs: raw.oneTapWaitMs ?? 8000,
     welcomeCard: raw.welcomeCard === false ? false : ((raw.welcomeCard ?? {}) as WelcomeCardSettings),
     lookup: lookupFrom(raw.lookup ?? {}),
   };

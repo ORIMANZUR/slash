@@ -96,6 +96,26 @@ test('a new visitor fills in the welcome card and every section is written for t
   }
 });
 
+test('when Google never answers, the welcome card shows anyway', async () => {
+  const server = await startServer({ AI_MOCK: '1', GOOGLE_CLIENT_ID: 'test-client.apps.googleusercontent.com' });
+  try {
+    const page = await browser.newPage();
+    await page.route('https://accounts.google.com/**', () => {}); // never answered
+    await page.route('**/api/config?*', async (route) => {
+      const response = await route.fetch();
+      const settings = await response.json();
+      settings.identify.oneTapWaitMs = 500; // the default is 8 seconds
+      await route.fulfill({ response, json: settings });
+    });
+    await page.goto(`${server.url}/example/`);
+    await page.locator('[data-slash-welcome-card]').waitFor({ state: 'attached', timeout: 5000 });
+    const trace = await page.evaluate(() => (window as any).Slash.state.trace);
+    assert.equal(trace.find((t: any) => t.step === 'google one tap')?.status, 'timeout');
+  } finally {
+    server.stop();
+  }
+});
+
 test('when the AI fails, the page keeps its original sections', async () => {
   const server = await startServer({ AI_MOCK: 'error' });
   try {
