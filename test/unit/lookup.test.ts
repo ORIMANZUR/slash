@@ -50,12 +50,12 @@ test('a patch keeps only known fields, cleaned', () => {
 
 test('a company domain comes from a work email only', () => {
   assert.equal(companyDomainOf('dana@northside.fit'), 'northside.fit');
-  assert.equal(companyDomainOf('dana@gmail.com'), undefined);
+  assert.equal(companyDomainOf('someone@gmail.com'), undefined);
   assert.equal(companyDomainOf('dana@yahoo.co.uk'), undefined);
 });
 
 test('username guesses come from the email, never from shared inboxes', () => {
-  assert.deepEqual(usernameGuesses('dana.cohen88@gmail.com'), ['dana.cohen88', 'danacohen88', 'dana.cohen']);
+  assert.deepEqual(usernameGuesses('slash.tester88@gmail.com'), ['slash.tester88', 'slashtester88', 'slash.tester']);
   assert.deepEqual(usernameGuesses('info@northside.fit'), []);
 });
 
