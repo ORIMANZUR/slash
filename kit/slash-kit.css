@@ -130,7 +130,7 @@
 
 .slash *, .slash *::before, .slash *::after { box-sizing: border-box; }
 .slash :where(h1, h2, h3, h4, p, ul, ol, li, figure, blockquote, dl, dd) { margin: 0; padding: 0; }
-.slash :where(ul, ol) { list-style: none; }
+.slash :where(ul, ol, li) { list-style: none; } /* li too: an item outside a list still gets a bullet */
 .slash :where(a) { color: inherit; }
 .slash :where(img, svg) { display: block; max-width: 100%; }
 .slash :where(img) { height: auto; }
